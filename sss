@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonafide – Café</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{
+margin:0;
+font-family:'Inter',sans-serif;
+background:#FAF8F4;
+color:#3B2A1E;
+}
+header{
+background:#3B2A1E;
+color:white;
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:500;
+}
+.hero{
+height:80vh;
+background:url('https://images.unsplash.com/photo-1509042239860-f550ce710b93') center/cover no-repeat;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:48px;
+margin-bottom:10px;
+}
+.hero p{
+max-width:600px;
+}
+.buttons a{
+background:#C9A46A;
+color:white;
+padding:12px 24px;
+margin:10px;
+text-decoration:none;
+border-radius:4px;
+}
+section{
+padding:80px 40px;
+max-width:1100px;
+margin:auto;
+}
+section h2{
+font-family:'Playfair Display',serif;
+font-size:36px;
+margin-bottom:20px;
+}
+.features{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+.feature{
+background:#F5EBDD;
+padding:20px;
+border-radius:8px;
+}
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+.gallery img{
+width:100%;
+border-radius:6px;
+}
+.testimonials blockquote{
+background:#F5EBDD;
+padding:20px;
+border-left:4px solid #C9A46A;
+margin-bottom:15px;
+}
+.cta{
+background:#3B2A1E;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+.cta a{
+background:#C9A46A;
+padding:14px 28px;
+color:white;
+text-decoration:none;
+border-radius:5px;
+}
+footer{
+background:#2A1D14;
+color:white;
+padding:40px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>Bonafide</h2>
+<nav>
+<a href="#esencia">Nuestra esencia</a>
+<a href="#experiencias">Experiencias</a>
+<a href="#galeria">Galería</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>El café que te hace sentir en casa</h1>
+<p>Un espacio cálido en el corazón de la ciudad para disfrutar café de calidad, atención cercana y momentos que invitan a volver.</p>
+<div class="buttons">
+<a href="#menu">Ver menú</a>
+<a href="#contacto">Visítanos</a>
+</div>
+</section>
+
+<section id="esencia">
+<h2>Más que café, una experiencia</h2>
+<p>En Bonafide creemos que un buen café no es solo una bebida, es un momento. Por eso cuidamos cada detalle: desde la calidad de nuestros granos hasta la calidez con la que recibimos a cada persona.</p>
+<p>Somos un espacio tranquilo donde podés hacer una pausa, conversar, trabajar o simplemente disfrutar un café cremoso acompañado de algo rico.</p>
+</section>
+
+<section>
+<h2>Lo que nuestros clientes aman</h2>
+<div class="features">
+<div class="feature">☕ Café cremoso y de alta calidad</div>
+<div class="feature">🥐 Medialunas frescas y deliciosas</div>
+<div class="feature">🍰 Cheesecake y postres recomendados</div>
+<div class="feature">🤍 Atención cálida y amable</div>
+<div class="feature">🌿 Ambiente tranquilo y acogedor</div>
+</div>
+</section>
+
+<section id="experiencias">
+<h2>Experiencias favoritas</h2>
+<p><strong>Desayunos:</strong> Café recién preparado con medialunas doradas o jugo de naranja exprimido.</p>
+<p><strong>Brunch:</strong> Una opción ideal para disfrutar con amigos o en pareja.</p>
+<p><strong>Café y charla:</strong> El ambiente perfecto para relajarse con música suave y buena compañía.</p>
+<p><strong>Postres:</strong> Cheesecake de limón y delicias dulces que nuestros clientes recomiendan.</p>
+</section>
+
+<section class="testimonials">
+<h2>Lo que dicen nuestros clientes</h2>
+<blockquote>"Realmente se nota la calidad y la calidez de una familia comprometida con el servicio del café."</blockquote>
+<blockquote>"Muy rico todo y excelente la atención."</blockquote>
+<blockquote>"El mejor café de San Luis, cremoso y calientito."</blockquote>
+<blockquote>"Un lugar cálido al que dan ganas de volver."</blockquote>
+</section>
+
+<section id="galeria">
+<h2>Galería</h2>
+<div class="gallery">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085">
+<img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0">
+<img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814">
+<img src="https://images.unsplash.com/photo-1511920170033-f8396924c348">
+</div>
+</section>
+
+<section class="cta">
+<h2>Tomate un momento para vos</h2>
+<p>Te esperamos para que disfrutes un café increíble, buena música y una atención que hace la diferencia.</p>
+<br>
+<a href="#contacto">Visitar Bonafide</a>
+</section>
+
+<footer id="contacto">
+<p><strong>Ubicación</strong> – Centro de la ciudad</p>
+<p><strong>Horarios</strong> – Todos los días</p>
+<p><strong>Redes sociales</strong> – Instagram | Facebook</p>
+<p><strong>Contacto</strong> – Teléfono / WhatsApp</p>
+
+<p style="margin-top:20px">Bonafide – Un lugar para hacer una pausa y disfrutar.</p>
+</footer>
+
+</body>
+</html>
